@@ -1,0 +1,74 @@
+html {
+  scroll-padding-top: 6rem;
+}
+
+.studio-nav .wordmark,
+.studio-nav .studio-links a {
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ed-breadcrumb a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+body :is(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid #83e4de;
+  outline-offset: 3px;
+}
+
+.accessibility-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.page-title h1 {
+  overflow-wrap: anywhere;
+}
+
+body .before-top span:not(.rating),
+body .before-meta,
+body .before-meta span {
+  color: #595665;
+}
+
+body #review-count {
+  color: #605c6b;
+}
+
+body .hero-art-foot > span {
+  background: #282337;
+  color: #fff;
+  padding: 3px 5px;
+}
+
+@media (max-width: 740px) {
+  body .studio-nav {
+    position: relative;
+    height: auto;
+  }
+
+  body .studio-nav .studio-links {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    overflow: visible;
+    gap: 6px 16px;
+  }
+
+  body .studio-nav .studio-links a {
+    min-height: 32px;
+    font-size: .75rem !important;
+  }
+
+  html {
+    scroll-padding-top: 1rem;
+  }
+}

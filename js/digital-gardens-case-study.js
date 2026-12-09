@@ -15,14 +15,17 @@ for (const button of pathButtons) button.addEventListener('click',()=>{
   document.querySelector('#path-caption').textContent=item.caption;
   document.querySelector('#path-zoom').dataset.image=item.src;document.querySelector('#path-zoom').dataset.caption=item.caption;
 });
-const dialog=document.querySelector('#gallery-dialog');const dialogImage=document.querySelector('#dialog-image');const dialogCaption=document.querySelector('#dialog-caption');let opener=null;
+const dialog=document.querySelector('#gallery-dialog');const dialogImage=document.querySelector('#dialog-image');const dialogCaption=document.querySelector('#dialog-caption');const zoomButton=document.querySelector('#dialog-zoom');let opener=null;
+function setZoom(zoomed){dialogImage.classList.toggle('is-fit',!zoomed);zoomButton.textContent=zoomed?'Zoom out':'Zoom in';}
 for(const trigger of document.querySelectorAll('.image-open')) trigger.addEventListener('click',()=>{
- opener=trigger;dialogImage.src=trigger.dataset.image;dialogImage.alt=(trigger.querySelector('img')?.alt||'Project screenshot')+' (enlarged)';dialogCaption.textContent=trigger.dataset.caption||'Project screenshot';dialogImage.classList.add('is-fit');dialog.showModal();
+ opener=trigger;dialogImage.src=trigger.dataset.image;dialogImage.alt=(trigger.querySelector('img')?.alt||'Project screenshot')+' (enlarged)';dialogCaption.textContent=trigger.dataset.caption||'Project screenshot';setZoom(false);dialog.showModal();
 });
 function closeImage(){dialog.close();opener?.focus();}
 document.querySelector('#dialog-close').addEventListener('click',closeImage);
 dialog.addEventListener('click',event=>{if(event.target===dialog)closeImage()});
+dialog.addEventListener('keydown',event=>{if(event.key==='Escape'&&!event.defaultPrevented){event.preventDefault();closeImage()}});
 dialog.addEventListener('close',()=>opener?.focus());
-dialogImage.addEventListener('click',()=>dialogImage.classList.toggle('is-fit'));
+zoomButton.addEventListener('click',()=>setZoom(dialogImage.classList.contains('is-fit')));
+dialogImage.addEventListener('click',()=>setZoom(dialogImage.classList.contains('is-fit')));
 function updateProgress(){const scrollable=document.documentElement.scrollHeight-window.innerHeight;document.documentElement.style.setProperty('--read-progress',`${scrollable>0?Math.min(100,Math.max(0,window.scrollY/scrollable*100)):0}%`)}
 addEventListener('scroll',updateProgress,{passive:true});addEventListener('resize',updateProgress,{passive:true});updateProgress();

@@ -1,0 +1,16 @@
+
+/* Shared header styles scoped to the navigation so older case-study components are untouched. */
+@import url('accessibility.css');
+body .studio-nav{height:78px;min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 clamp(20px,4.5vw,80px);background:#101019f5;position:sticky;top:0;z-index:100;border-bottom:1px solid #ffffff24;box-sizing:border-box}
+body .studio-nav .wordmark{text-decoration:none;color:#f9f5fa;white-space:nowrap;font-family:'DM Sans',Arial,sans-serif;font-size:.93rem;letter-spacing:.08em;font-weight:650}
+body .studio-nav .wordmark strong{font-size:1.32em;font-weight:800;margin-right:9px;letter-spacing:-.06em}
+body .studio-nav .studio-links{display:flex;align-items:center;gap:clamp(12px,2.5vw,38px)}
+body .studio-nav .studio-links a{display:inline-block;white-space:nowrap;text-decoration:none;color:#f9f5fa;font-family:'DM Sans',Arial,sans-serif;font-weight:650;font-size:.79rem;text-transform:uppercase;letter-spacing:.055em}
+body .studio-nav .studio-links a:hover{color:#bda1d8}
+body .studio-nav .studio-links .resume{padding:11px 17px;border:1px solid #c6b8d8}
+body > .skip{position:absolute;left:-100vw;top:10px;background:#fff;color:#111;padding:12px;z-index:110}body > .skip:focus{left:15px}
+@media(max-width:740px){body .studio-nav{height:auto;min-height:69px;flex-wrap:wrap;padding:14px 20px;gap:12px}body .studio-nav .studio-links{width:100%;justify-content:space-between;gap:7px;overflow:auto}body .studio-nav .studio-links a{font-size:.68rem!important}body .studio-nav .studio-links .resume{padding:7px!important}}
+@media(max-width:460px){body .studio-nav .wordmark{font-size:.8rem!important}body .studio-nav .studio-links a{font-size:.61rem!important}}
+/* Match case-study navigation to the editorial studio shell without replacing case content. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+body{font-family:'DM Sans',Arial,sans-serif!important}.studio-nav{font-family:'DM Sans',Arial,sans-serif!important}.studio-nav *{font-family:inherit!important}.studio-nav .wordmark{font-size:.93rem!important;letter-spacing:.08em!important;font-weight:650!important;text-transform:none!important}.studio-nav .wordmark strong{font-size:1.32em!important;letter-spacing:-.06em!important}.studio-links a{font-size:.79rem!important;font-weight:650!important;letter-spacing:.055em!important;color:#f9f5fa!important}.studio-links .resume{border-radius:0!important}.studio-links a:hover{color:#bda1d8!important}.studio-nav{background:#101019f5!important;border-color:#ffffff24!important}.studio-nav .skip{display:none}body :is(h1,h2,h3){font-family:'DM Sans',Arial,sans-serif!important}body .ed-breadcrumb{margin-top:0!important}@media(max-width:740px){.studio-links a{font-size:.68rem!important}}@media(max-width:460px){.studio-links a{font-size:.61rem!important}}

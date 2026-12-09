@@ -1,0 +1,75 @@
+/* ZOE THOMPSON — CONTEMPORARY GALLERY REFRESH | 2026
+   No synthetic illustrations or stock people. Project visuals are original supplied files.
+   Portrait slot displays uploaded image at images/portrait/zoe-portrait.jpg when available.
+*/
+:root{--ed-bg:#0d1020;--ed-surface:#171b2c;--ed-ink:#f4f1fa;--ed-muted:#c7c8d8;--ed-aqua:#9ce2dc;--ed-lilac:#cbb5ed;--ed-line:rgba(225,226,242,.20);--ed-display:'Manrope',Arial,sans-serif;--ed-body:'Manrope',Arial,sans-serif;--font-sans:'Manrope',Arial,sans-serif;--font-serif:'Manrope',Arial,sans-serif;--font-ui:'Manrope',Arial,sans-serif;--font-display:'Manrope',Arial,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:115px}
+body,body :is(button,input,select,textarea){font-family:'Manrope',Arial,sans-serif!important}
+body :is(h1,h2,h3,h4,.hero-title,.footer-marquee,.case-sub,.case-callout){font-family:'Manrope',Arial,sans-serif!important;font-style:normal!important;font-weight:650!important;letter-spacing:-.048em!important;line-height:1.12!important}
+body :is(h1,h2,h3,h4) :is(em,i){font-style:normal!important;font-weight:inherit!important;letter-spacing:inherit!important}
+body .ed-header{background:rgba(13,16,32,.96)!important;border-bottom:1px solid var(--ed-line)!important;min-height:72px!important}
+body .ed-brand{font-family:'Manrope',Arial,sans-serif!important;font-size:1.05rem!important;font-weight:750!important;letter-spacing:.04em!important;text-transform:uppercase!important}
+body .ed-brand:after{content:'✦';font-size:.75em;color:var(--ed-lilac)}
+body .ed-nav a,body .ed-contact{font-family:'Manrope',Arial,sans-serif!important;font-weight:560!important;font-size:.82rem!important}
+body .ed-contact{border-radius:7px!important}
+body :is(.eyebrow,.overline,.section-rail,.meta-label,.kicker,.work-index,.hero-number,.topline,.hero-topline){font-family:'Manrope',Arial,sans-serif!important;letter-spacing:.07em!important;font-weight:650!important;font-size:.74rem!important;text-transform:none!important}
+body :is(.round-link,.btn,.pill,.filter,.zp-page-toc,.zp-project-dock){font-family:'Manrope',Arial,sans-serif!important}
+/* homepage gallery hero */
+body .gallery-hero{position:relative;display:block;min-height:0!important;max-height:none!important;padding:clamp(44px,7vw,104px) clamp(22px,7.5vw,125px) 27px!important;background:#0d1020!important;overflow:hidden;border-bottom:1px solid var(--ed-line)}
+.gallery-hero:before{content:'';position:absolute;pointer-events:none;inset:-30% -20% auto auto;width:65%;aspect-ratio:1;background:radial-gradient(circle,rgba(115,91,178,.15),transparent 70%)}
+.gallery-hero-layout{width:min(100%,1420px);margin:auto;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;position:relative}
+.gallery-hero-copy{min-width:0;position:relative;z-index:1}
+.gallery-edition{font-size:.72rem!important;letter-spacing:.2em!important;color:#ccc7e1!important;font-weight:650;margin:0 0 clamp(22px,3.6vw,50px)}
+.gallery-edition span{color:var(--ed-aqua);margin:0 10px}
+body .gallery-hero h1{font-family:'Manrope',Arial,sans-serif!important;font-size:clamp(3.05rem,7.2vw,7.6rem)!important;font-weight:600!important;line-height:1.06!important;letter-spacing:-.075em!important;max-width:880px;margin:0 0 32px;text-wrap:balance}
+.gallery-hero h1 span{color:#c8aaf5}
+.gallery-hero-description{font-size:clamp(.95rem,1.45vw,1.09rem);color:#d7d5e4;line-height:1.8;max-width:50ch;margin:0 0 26px}
+.gallery-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:11px}
+.gallery-hero-actions a{font-family:'Manrope',Arial,sans-serif!important;display:inline-flex;align-items:center;justify-content:space-between;gap:26px;min-height:47px;padding:11px 16px;text-decoration:none;font-size:.85rem;font-weight:650;border-radius:6px;transition:transform .2s ease,background .2s ease}
+.gallery-primary-action{background:#c5b0f4;color:#131225!important}
+.gallery-secondary-action{background:transparent;color:#f3eef9!important;border:1px solid #858398}
+.gallery-hero-actions a:hover{transform:translateY(-2px)}
+.gallery-disciplines{margin:40px 0 0;font-size:.75rem;line-height:1.8;color:#d7d2e5;letter-spacing:.015em}
+.gallery-disciplines span{color:var(--ed-aqua);margin:0 10px}
+.gallery-portrait-wrapper{min-width:0;position:relative;width:100%;max-width:570px;margin-inline:auto}
+.gallery-portrait-card{width:100%;aspect-ratio:4/4.6;max-height:600px;position:relative;overflow:hidden;background:linear-gradient(135deg,#353354 0%,#202742 48%,#12192a 100%);border:1px solid rgba(225,216,250,.38);border-radius:52% 52% 2px 2px / 36% 36% 2px 2px}
+.gallery-portrait-card:before{content:'';position:absolute;inset:15px;border:1px solid rgba(225,216,250,.2);border-radius:inherit;pointer-events:none;z-index:2}
+.gallery-portrait-photo{display:block;width:100%;height:100%!important;object-fit:cover;object-position:center 30%;position:absolute;inset:0;z-index:1;filter:saturate(.85)}
+.gallery-portrait-photo[hidden]{display:none!important}
+.gallery-portrait-fallback{display:flex;position:absolute;inset:0;align-items:center;justify-content:center;flex-direction:column;gap:30px;opacity:.85}
+.gallery-fallback-mark{font-size:clamp(6rem,13vw,11rem);font-weight:400;letter-spacing:-.12em;color:#ab9bc9}
+.gallery-fallback-note{font-size:.69rem;letter-spacing:.27em;color:#b9b6d2}
+.gallery-portrait-corner{position:absolute;z-index:3;bottom:23px;left:30px;letter-spacing:.17em;color:#e4ddee;font-size:.66rem}
+.gallery-portrait-caption{color:#adafc3;text-align:center;font-size:.78rem;letter-spacing:.02em;margin:13px 0 0}
+.gallery-hero-rule{width:min(100%,1420px);margin:clamp(33px,5vw,76px) auto 0;padding-top:16px;border-top:1px solid var(--ed-line);display:flex;justify-content:space-between;gap:15px;font-size:.7rem;letter-spacing:.11em;color:#bfc2d4}
+/* elevate editorial project work: actual screenshots lead; no invented smartphone */
+body .works-section{background:#111526!important}
+body .section-shell{padding-top:clamp(65px,8vw,120px);padding-bottom:clamp(65px,8vw,120px)}
+body .section-heading h2,body .about-copy h2{font-size:clamp(2.6rem,5vw,5.3rem)!important;font-weight:610!important;line-height:1.13!important;letter-spacing:-.065em!important}
+body .work-list{gap:0!important}
+body .work-feature{grid-template-columns:minmax(0,1fr);border-top:1px solid var(--ed-line);padding:clamp(26px,5vw,64px) 0;gap:clamp(22px,4vw,55px)!important;align-items:center;text-decoration:none!important}
+body .work-image{border-radius:4px!important;background:#2a2945!important;overflow:hidden;aspect-ratio:4/3;max-height:530px}
+body .work-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 24%}
+body .work-image-smile img{object-position:50% 4%}
+body .work-description h3{font-size:clamp(2.6rem,5vw,5.3rem)!important;line-height:1.1!important;letter-spacing:-.065em!important;margin:14px 0 15px!important}
+body .work-description h3 span{color:var(--ed-lilac)}
+body .work-description>p{font-size:.98rem;max-width:37ch;line-height:1.75}
+body .work-tags span{border-radius:4px!important;padding:7px 10px!important;font-size:.72rem!important}
+.gallery-podium-poster{height:100%;width:100%;padding:clamp(24px,4vw,52px);display:flex;flex-direction:column;justify-content:space-between;color:#f3f0fc;background:radial-gradient(circle at 80% 10%,rgba(154,139,222,.24),transparent 58%),linear-gradient(145deg,#292b51,#181a30)}
+.gallery-podium-poster>span{font-size:.72rem;letter-spacing:.13em;color:#dfd2f8}
+.gallery-podium-poster strong{font-size:clamp(3.3rem,7vw,7rem);font-weight:600;letter-spacing:-.09em;line-height:1}
+.gallery-podium-poster strong span{font-size:.4em;vertical-align:top;margin-left:15px;color:#8cdacc}
+.gallery-podium-poster p{font-size:clamp(1rem,2vw,1.5rem);color:#eee6fc}
+.gallery-podium-poster .gallery-podium-foot{font-size:.65rem;color:#acaeca}
+/* calm all-case-studies typography and link visual language */
+body:not(:has(.gallery-hero)) :is(h1,.hero h1){font-size:clamp(2.8rem,6vw,6.5rem)!important;font-weight:650!important;letter-spacing:-.065em!important;overflow-wrap:break-word}
+body:not(:has(.gallery-hero)) :is(h2,.section h2){font-size:clamp(2.1rem,4vw,4.2rem)!important;font-weight:650!important;letter-spacing:-.055em!important}
+body:not(:has(.gallery-hero)) :is(.hero,.hero-art,.stage,.visual-record-section){border-radius:3px!important}
+body .ed-related{margin-bottom:70px}
+body .ed-related a{text-decoration-thickness:1px!important}
+body .ed-breadcrumb{font-size:.78rem}
+body :is(button,a):focus-visible{outline:3px solid var(--ed-aqua)!important;outline-offset:4px!important}
+@media(min-width:850px){.gallery-hero-layout{grid-template-columns:minmax(0,1.13fr) minmax(300px,.87fr)}.gallery-portrait-wrapper{max-width:530px}body .work-feature{grid-template-columns:minmax(0,1.05fr) minmax(0,.92fr)}body .work-feature-reverse .work-image{order:2}body .work-feature-reverse .work-description{order:1}}
+@media(max-width:849px){.gallery-portrait-wrapper{max-width:440px}.gallery-portrait-card{max-height:510px}.gallery-hero h1{font-size:clamp(3.05rem,9.2vw,5.7rem)!important}}
+@media(max-width:540px){body .gallery-hero{padding:40px 20px 20px!important}.gallery-edition{font-size:.64rem!important}.gallery-hero h1{font-size:clamp(2.75rem,11.5vw,4.5rem)!important;letter-spacing:-.065em!important}.gallery-hero-description{font-size:.95rem}.gallery-disciplines{font-size:.7rem;margin-top:28px}.gallery-disciplines span{margin:0 4px}.gallery-portrait-wrapper{max-width:350px}.gallery-portrait-card{aspect-ratio:4/4.2}.gallery-hero-rule{font-size:.61rem}.ed-nav{scrollbar-width:none}.ed-nav::-webkit-scrollbar{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
