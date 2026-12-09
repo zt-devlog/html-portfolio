@@ -1,5 +1,5 @@
 /* Shared portfolio navigation - applies to all four pages without overriding their design systems. */
-.zp-project-dock,.zp-page-toc,.zp-next-step,.zp-hero-projects{font-family:"DM Sans",system-ui,sans-serif;box-sizing:border-box}
+.zp-project-dock,.zp-page-toc,.zp-next-step,.zp-hero-projects{font-family:"DM Sans",Arial,sans-serif;box-sizing:border-box}
 .zp-project-dock *, .zp-page-toc *, .zp-next-step *, .zp-hero-projects *{box-sizing:border-box}
 body{padding-bottom:76px!important}
 .zp-project-dock{position:fixed;inset:auto 0 0;z-index:115;display:flex;align-items:center;gap:4px;padding:9px 12px max(9px,env(safe-area-inset-bottom));background:rgba(14,15,28,.97);border-top:1px solid rgba(180,198,223,.26);box-shadow:0 -8px 30px rgba(0,0,0,.24);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;white-space:nowrap}
@@ -25,3 +25,6 @@ html{scroll-padding-top:18px}
 @media(min-width:720px){.zp-project-dock{justify-content:center;gap:9px}.zp-dock-label{margin-right:20px}.zp-project-dock .zp-dock-link{font-size:13px;padding:10px 20px}.zp-hero-projects{margin:0 7vw 28px}.zp-hero-projects-label{width:auto;margin-right:12px}}
 @media(max-width:390px){.zp-dock-label{display:none}.zp-project-dock{padding-left:7px;padding-right:7px}.zp-project-dock .zp-dock-link{font-size:11px;padding:9px 10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+/* Human-friendly navigation typography */
+.zp-project-dock,.zp-page-toc,.zp-next-step,.zp-hero-projects,.zp-dock-label{font-family:'DM Sans',Arial,sans-serif!important;letter-spacing:.01em;text-transform:none}

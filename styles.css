@@ -1,6 +1,6 @@
 /* Zoe Thompson | Mobile-first portfolio. Base rules target narrow screens;
    larger layouts progressively enhance with min-width media queries. */
-:root{color-scheme:dark;--bg:#0b0b14;--surface:#151322;--surface2:#211a38;--cream:#f1edf8;--muted:#c2bdd1;--cyan:#77e5e5;--violet:#baa6f4;--stroke:#403a52;--font-sans:'DM Sans',Arial,sans-serif;--font-serif:'Cormorant Garamond',Georgia,serif}
+:root{color-scheme:dark;--bg:#0b0b14;--surface:#151322;--surface2:#211a38;--cream:#f1edf8;--muted:#c2bdd1;--cyan:#77e5e5;--violet:#baa6f4;--stroke:#403a52;--font-sans:'DM Sans',Arial,sans-serif;--font-serif:'Bricolage Grotesque',Arial,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:5rem}
 body{margin:0;min-width:0;overflow-x:clip;background:var(--bg);color:var(--cream);font-family:var(--font-sans);line-height:1.5;-webkit-font-smoothing:antialiased}
@@ -55,3 +55,41 @@ a{color:inherit;text-decoration:none}button{font:inherit}button,a{-webkit-tap-hi
 @keyframes float{50%{transform:translateY(-2rem) scale(1.025)}}@keyframes marquee{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:no-preference){.reveal{opacity:0;transform:translateY(1.5rem);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}.work-image img,.art-tile img,.experiment-media img{transition:transform .6s,filter .6s}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* 2026 typography refresh — editorial sans, no faux-luxury display serif. */
+:root{--font-sans:'DM Sans',Arial,sans-serif;--font-serif:'Bricolage Grotesque',Arial,sans-serif;--font-ui:'DM Sans',Arial,sans-serif;--font-display:'Bricolage Grotesque',Arial,sans-serif}
+body,button,input,textarea{font-family:'DM Sans',Arial,sans-serif}
+h1,h2,h3,.hero-title,.case-sub,.case-callout,.footer-marquee,.case-nav-end a{font-family:'Bricolage Grotesque',Arial,sans-serif;font-style:normal;letter-spacing:-.045em}
+h1 em,h2 em,h3 em,.hero-title em,.case-hero h1 em,.section-heading h2 em,.work-description h3 em{font-style:normal;font-weight:700}
+.eyebrow,.work-index,.hero-number,.kicker,.section-index,.small-label,.case-meta span,.proof-index,.zp-dock-label,.zp-page-toc,.zp-project-dock{font-family:'DM Sans',Arial,sans-serif}
+
+/* Scaled for the wider metrics of Bricolage Grotesque, not for a narrow calligraphic serif. */
+.hero-title{font-size:clamp(3.25rem,10vw,6.5rem);line-height:1.03;letter-spacing:-.06em;font-weight:700}
+.section-heading h2,.about-copy h2{font-size:clamp(2.9rem,7vw,5.2rem);line-height:1.07;font-weight:700}
+.work-description h3{font-size:clamp(2.8rem,7vw,5.3rem);line-height:1.04;font-weight:700}
+.case-hero h1{font-size:clamp(3rem,8vw,6.2rem);line-height:1.05;font-weight:700}
+.case-sub{font-size:clamp(1.25rem,3vw,2rem);line-height:1.35}
+.case-block h2{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.09;font-weight:700}
+.flow-cards h3{font-size:clamp(1.5rem,3vw,2rem);font-weight:600}
+.footer-marquee{font-size:clamp(2.4rem,8vw,5.5rem);font-weight:700}
+
+/* Portfolio type revision: playful, rounded, expressive — no typewriter/monospace. */
+:root{--font-sans:'DM Sans',Arial,sans-serif;--font-serif:'Bricolage Grotesque',Arial,sans-serif;--font-ui:'DM Sans',Arial,sans-serif;--font-display:'Bricolage Grotesque',Arial,sans-serif}
+body,button,input,textarea,select,pre,code{font-family:'DM Sans',Arial,sans-serif}
+h1,h2,h3,h4,.hero-title,.work-description h3,.footer-marquee,.case-sub,.case-callout,.case-nav-end a{font-family:'Bricolage Grotesque',Arial,sans-serif;font-style:normal;letter-spacing:-.035em;font-optical-sizing:auto}
+h1 em,h2 em,h3 em,.hero-title em{font-style:normal;font-weight:700}
+.eyebrow,.work-index,.hero-number,.kicker,.section-index,.small-label,.case-meta span,.proof-index,.zp-dock-label,.zp-page-toc,.zp-project-dock{font-family:'DM Sans',Arial,sans-serif;letter-spacing:.07em;text-transform:none;font-weight:600}
+
+.hero-title{font-size:clamp(3.3rem,10vw,7.1rem);line-height:1.02;letter-spacing:-.055em;font-weight:700}
+.section-heading h2,.about-copy h2{font-size:clamp(3rem,7vw,5.5rem);line-height:1.08;font-weight:700}
+.work-description h3{font-size:clamp(3rem,7vw,5.7rem);line-height:1.06;font-weight:700}
+.case-hero h1{font-size:clamp(3.1rem,8vw,6.5rem);line-height:1.06;font-weight:700}
+.footer-marquee{font-weight:700;letter-spacing:-.045em}
+
+/* Option A: playful type / third-person editorial system */
+:root{--font-sans:'DM Sans',Arial,sans-serif;--font-serif:'Bricolage Grotesque',Arial,sans-serif}
+body,button,input,textarea,select{font-family:var(--font-sans)}
+h1,h2,h3,h4,.hero-title,.work-description h3,.footer-marquee,.case-sub,.case-callout,.case-nav-end a{font-family:var(--font-serif);font-style:normal;font-optical-sizing:auto;letter-spacing:-.035em}
+.hero-title em,.section-heading h2 em,.work-description h3 em,.about-copy h2 em,.case-hero h1 em,.case-block h2 em,.statement em{font-style:normal;font-weight:700}
+.hero-title{font-weight:700;line-height:1.04;letter-spacing:-.05em}
+@media(max-width:420px){.hero-title{font-size:clamp(3rem,12vw,4.5rem)}}
