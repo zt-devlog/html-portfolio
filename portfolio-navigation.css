@@ -1,0 +1,27 @@
+/* Shared portfolio navigation - applies to all four pages without overriding their design systems. */
+.zp-project-dock,.zp-page-toc,.zp-next-step,.zp-hero-projects{font-family:"DM Sans",system-ui,sans-serif;box-sizing:border-box}
+.zp-project-dock *, .zp-page-toc *, .zp-next-step *, .zp-hero-projects *{box-sizing:border-box}
+body{padding-bottom:76px!important}
+.zp-project-dock{position:fixed;inset:auto 0 0;z-index:115;display:flex;align-items:center;gap:4px;padding:9px 12px max(9px,env(safe-area-inset-bottom));background:rgba(14,15,28,.97);border-top:1px solid rgba(180,198,223,.26);box-shadow:0 -8px 30px rgba(0,0,0,.24);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;white-space:nowrap}
+.zp-dock-label{font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:#b8bfd0;margin-right:10px;flex:none}
+.zp-project-dock .zp-dock-link{font-size:12px;font-weight:600;line-height:1.35;flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:9px 13px;border:1px solid transparent;border-radius:5px;color:#dedfea!important;text-decoration:none!important;background:transparent;white-space:nowrap}
+.zp-project-dock .zp-dock-link:hover,.zp-project-dock .zp-dock-link:focus-visible{border-color:#86e6e2;color:white!important}
+.zp-project-dock .zp-dock-link[aria-current=page]{background:#83e4de;color:#111627!important;border-color:#83e4de}
+.zp-hero-projects{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:14px 6vw 28px;padding:12px 0;color:#f8f6ff}
+.zp-hero-projects-label{display:block;width:100%;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#d8d5e7}
+.zp-hero-projects a{font-size:12px;line-height:1.3;display:inline-flex;align-items:center;min-height:44px;border:1px solid #a8e5e6a1;color:#f6fdff!important;background:#141a2dcd;border-radius:3px;padding:10px 14px;text-decoration:none}
+.zp-hero-projects a:hover{background:#83e4de;color:#121523!important}
+.zp-page-toc{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:14px max(20px,calc((100% - 1250px)/2));background:#171a2a;border-top:1px solid #ffffff24;border-bottom:1px solid #ffffff24;color:#ebebf3}
+.zp-page-toc-label{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#b9c5d5;margin-right:10px}
+.zp-page-toc a{display:inline-flex;align-items:center;min-height:42px;padding:9px 13px;border:1px solid #ffffff3b;border-radius:4px;color:#f2f0fa!important;font-size:12px;text-decoration:none!important}
+.zp-page-toc a:hover{border-color:#83e4de;color:#83e4de!important}
+.zp-next-step{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:32px max(20px,calc((100% - 1250px)/2));border-top:1px solid #ffffff35;background:#1a1d2c;color:#f6f3fb}
+.zp-next-step p{width:100%;margin:0 0 4px;color:#b8bfce;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.zp-next-step a{display:inline-flex;align-items:center;min-height:44px;padding:11px 17px;border:1px solid #ffffff52;border-radius:4px;color:#fff!important;font-size:13px;text-decoration:none!important}
+.zp-next-step a:first-of-type{background:#83e4de;color:#141727!important;border-color:#83e4de;font-weight:700}
+.zp-next-step a:hover{border-color:#83e4de}
+.zp-project-dock a:focus-visible,.zp-hero-projects a:focus-visible,.zp-page-toc a:focus-visible,.zp-next-step a:focus-visible{outline:3px solid #83e4de;outline-offset:3px}
+html{scroll-padding-top:18px}
+@media(min-width:720px){.zp-project-dock{justify-content:center;gap:9px}.zp-dock-label{margin-right:20px}.zp-project-dock .zp-dock-link{font-size:13px;padding:10px 20px}.zp-hero-projects{margin:0 7vw 28px}.zp-hero-projects-label{width:auto;margin-right:12px}}
+@media(max-width:390px){.zp-dock-label{display:none}.zp-project-dock{padding-left:7px;padding-right:7px}.zp-project-dock .zp-dock-link{font-size:11px;padding:9px 10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
